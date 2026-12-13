@@ -1,11 +1,10 @@
 {
   "contributions": 4613,
-  "current_streak": 5,
+  "current_streak": 0,
   "longest_streak": 11,
   "followers": 22,
   "since": "2024",
   "weeks": [
-    2,
     4,
     6,
     27,
@@ -56,6 +55,7 @@
     59,
     92,
     71,
-    183
+    183,
+    0
   ]
 }
